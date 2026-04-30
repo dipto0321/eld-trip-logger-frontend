@@ -5,6 +5,23 @@
 
 @plugin 'tailwindcss-animate';
 
+@theme {
+  --color-eld-primary-blue: #2158C1;
+  --color-eld-driving: #2196F3;
+  --color-eld-on-duty: #FF9800;
+  --color-eld-sleeper-berth: #9C27B0;
+  --color-eld-off-duty: #757575;
+  --color-eld-success: #4CAF50;
+  --color-eld-background: #F8F9FA;
+  --color-eld-card: #FFFFFF;
+  --color-eld-border: #E0E0E0;
+  --color-eld-text-primary: #212121;
+  --color-eld-text-secondary: #757575;
+  --color-eld-text-muted: #9E9E9E;
+  --color-primary-blue: #2158C1;
+  --color-primary-light: #2196F3;
+}
+
 @custom-variant dark (&:is(.dark *));
 
 :root {
@@ -41,6 +58,20 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+
+  /* ELD Status Colors */
+  --eld-primary-blue: #2158C1;
+  --eld-driving: #2196F3;
+  --eld-on-duty: #FF9800;
+  --eld-sleeper-berth: #9C27B0;
+  --eld-off-duty: #757575;
+  --eld-success: #4CAF50;
+  --eld-background: #F8F9FA;
+  --eld-card: #FFFFFF;
+  --eld-border: #E0E0E0;
+  --eld-text-primary: #212121;
+  --eld-text-secondary: #757575;
+  --eld-text-muted: #9E9E9E;
 }
 
 .dark {
@@ -76,6 +107,20 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
+
+  /* ELD Status Colors (Dark mode) */
+  --eld-primary-blue: #2158C1;
+  --eld-driving: #2196F3;
+  --eld-on-duty: #FF9800;
+  --eld-sleeper-berth: #9C27B0;
+  --eld-off-duty: #757575;
+  --eld-success: #4CAF50;
+  --eld-background: #F8F9FA;
+  --eld-card: #FFFFFF;
+  --eld-border: #E0E0E0;
+  --eld-text-primary: #212121;
+  --eld-text-secondary: #757575;
+  --eld-text-muted: #9E9E9E;
 }
 
 @theme inline {
