@@ -1,4 +1,5 @@
 import TripForm from '@/pages/Dashboard/components/TripForm'
+import TripSummary from '@/pages/Dashboard/components/TripSummary'
 
 const Dashboard = () => {
   return (
@@ -6,7 +7,7 @@ const Dashboard = () => {
       <div className="grid grid-cols-12 gap-4">
         <div className="col-span-3 space-y-4">
           <TripForm />
-          <div>Trip Summary coming soon...</div>
+          <TripSummary />
         </div>
         <div className="col-span-9">
           <div>Map coming soon...</div>
