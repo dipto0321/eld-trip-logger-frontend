@@ -1,9 +1,11 @@
+import TripForm from '@/pages/Dashboard/components/TripForm'
+
 const Dashboard = () => {
   return (
     <div className="min-h-[calc(100vh-60px)] p-4">
       <div className="grid grid-cols-12 gap-4">
         <div className="col-span-3 space-y-4">
-          <div>Tripform coming soon ....</div>
+          <TripForm />
           <div>Trip Summary coming soon...</div>
         </div>
         <div className="col-span-9">
