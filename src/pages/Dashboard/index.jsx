@@ -1,5 +1,6 @@
 import Legend from '@/pages/Dashboard/components/Legend'
 import TripForm from '@/pages/Dashboard/components/TripForm'
+import TripPlanTable from '@/pages/Dashboard/components/TripPlanTable'
 import TripSummary from '@/pages/Dashboard/components/TripSummary'
 
 const Dashboard = () => {
@@ -16,9 +17,7 @@ const Dashboard = () => {
             Map coming soon...
           </div>
           <div className="flex gap-4">
-            <div className="rounded-2xl border border-dashed border-stone-300 bg-white p-6 text-sm text-stone-400">
-              Trip table
-            </div>
+            <TripPlanTable />
             <div className="rounded-2xl border border-dashed border-stone-300 bg-white p-6 text-sm text-stone-400">
               Trip summary
             </div>
