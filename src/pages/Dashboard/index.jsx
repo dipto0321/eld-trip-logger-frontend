@@ -1,3 +1,4 @@
+import DailyLog from '@/pages/Dashboard/components/DailyLog'
 import Legend from '@/pages/Dashboard/components/Legend'
 import Summary from '@/pages/Dashboard/components/Summary'
 import TripForm from '@/pages/Dashboard/components/TripForm'
@@ -25,9 +26,7 @@ const Dashboard = () => {
               <Summary />
             </div>
           </div>
-          <div className="w-full rounded-2xl border border-dashed border-stone-300 bg-white p-6 text-sm text-stone-400">
-            ELD log coming soon...
-          </div>
+          <DailyLog />
         </div>
       </div>
     </div>
