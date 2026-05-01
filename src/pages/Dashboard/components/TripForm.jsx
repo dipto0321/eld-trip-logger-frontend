@@ -39,7 +39,7 @@ const InputField = ({
     <Label htmlFor={id} className="text-[#1E293B]">
       {label}
     </Label>
-    <InputGroup className="relative flex items-center border border-stone-200 rounded-lg overflow-hidden p-0">
+    <InputGroup className="relative flex items-center border border-stone-200 rounded-lg overflow-hidden p-0 focus:ring-2 focus:ring-blue-500 focus:ring-offset-0 focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-0">
       <InputGroupInput id={id} placeholder={placeholder} type={type} />
       <InputGroupAddon>
         {iconType === ICON_TYPE.location ? (
