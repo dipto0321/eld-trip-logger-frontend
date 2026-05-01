@@ -69,7 +69,7 @@ const tripStops = [
 
 const TripPlanTable = () => {
   return (
-    <Card className="rounded-2xl border-stone-200 bg-white shadow-sm">
+    <Card className="h-full w-full flex-[2_1_0%] rounded-2xl border-stone-200 bg-white shadow-sm">
       <CardHeader className="pb-3">
         <CardTitle className="text-base font-semibold tracking-wide text-eld-primary-blue uppercase">
           Trip Plan &amp; Stops
